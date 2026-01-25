@@ -9,7 +9,7 @@
 🚀 CS student passionate about building real-world solutions from ideas.  <br>🧠 Strong in DSA & problem solving using Python, with consistent practice on LeetCode & Codeforces.  <br>⚡ Hackathon enthusiast experienced in rapid prototyping and team collaboration.  <br>⚙️ Currently learning backend development and system design fundamentals.  <br>🎯 Aspiring software engineer focused on writing clean, scalable, and impactful code.
 
 
-## 🌐 Socials:
+# 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivansgupta25/)
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivansgupta865@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Shivans_29/)
@@ -20,7 +20,7 @@
 
 
 
-## 🏆 SIH 2025 | Flagship Project — SCAAP
+#🏆 SIH 2025 | Flagship Project — SCAAP
 
 **SCAAP (Smart Classroom AI Attendance Platform)** is an AI-powered solution to eliminate proxy attendance and simplify classroom management.
 
@@ -42,7 +42,7 @@
 
 
 
-## 🦾 Engineering with an Iron Mindset
+# 🦾 Engineering with an Iron Mindset
 
 <p align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWR2aGFzd281cWJmeXJldmdteWFsaDlwYmF6MmdkMHdmcWMyNGJyeiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UJ5I7921pAOEU/giphy.gif" width="750" alt="Iron Man animation"/>
