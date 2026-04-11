@@ -20,7 +20,7 @@
 
 
 
-#🏆 SIH 2025 | Flagship Project — SCAAP
+# 🏆 SIH 2025 | Flagship Project — SCAAP
 
 **SCAAP (Smart Classroom AI Attendance Platform)** is an AI-powered solution to eliminate proxy attendance and simplify classroom management.
 
