@@ -1,65 +1,85 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=26&duration=4000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=700&lines=Hello+Master+👋;Please+have+a+tour+of+my+profile+✨;Code.+Create.+Collaborate.+🚀" />
-</p>
+
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=shivansgupta25&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F223982754%3Fu%3D1227d3f18871d64fc6136d3d43f5536c54b307e3%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=shivansgupta25&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F223982754%3Fu%3D1227d3f18871d64fc6136d3d43f5536c54b307e3%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Shivans Gupta's projects" />
+</picture>
+<!-- 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=shivansgupta25&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=shivansgupta25&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture> -->
 
 
-
-
-# 💫 About Me:
-🚀 CS student passionate about building real-world solutions from ideas.  <br>🧠 Strong in DSA & problem solving using Python, with consistent practice on LeetCode & Codeforces.  <br>⚡ Hackathon enthusiast experienced in rapid prototyping and team collaboration.  <br>⚙️ Currently learning backend development and system design fundamentals.  <br>🎯 Aspiring software engineer focused on writing clean, scalable, and impactful code.
-
-
-# 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivansgupta25/)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivansgupta865@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Shivans_29/)
-
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
-
-
-# 🏆 SIH 2025 | Flagship Project — SCAAP
-
-**SCAAP (Smart Classroom AI Attendance Platform)** is an AI-powered solution to eliminate proxy attendance and simplify classroom management.
-
-- 🤖 AI-based attendance to prevent proxies  
-- 🧑‍🎓 Dedicated student curriculum & progress tracking  
-- 📊 Smart analytics for students and faculty  
-
-<p align="left">
-  <a href="https://bronze-tony-67.tiiny.site/" target="_blank">
-    <img src="https://img.shields.io/badge/🚀%20Visit%20Project-SCAAP-FF7A00?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-</p>
-
-
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ShivansGupta25&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ShivansGupta25&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ShivansGupta25&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=shivansgupta25&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=shivansgupta25&mode=dark&v=2026-11-11" width="100%" alt="About Shivans Gupta: CS student focused on DSA, Python, and problem solving | LeetCode &amp;amp; GitHub active" />
+</picture>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ShivansGupta25&icon=0&color=0)](https://visitcount.itsvg.in)
 
 
 
-# 🦾 Engineering with an Iron Mindset
+## 💻 Tech Stack & Tools
 
-<p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWR2aGFzd281cWJmeXJldmdteWFsaDlwYmF6MmdkMHdmcWMyNGJyeiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UJ5I7921pAOEU/giphy.gif" width="750" alt="Iron Man animation"/>
-</p>
+<table width="100%" border="1" bordercolor="#00E5FF">
+<tr>
+<td width="50%" height="220" align="center" valign="middle">
+
+<h3>👨‍💻 Languages & Frontend</h3>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+
+</td>
+<td width="50%" height="220" align="center" valign="middle">
+
+<h3>⚙️ Backend & Databases</h3>
+
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" height="180" align="center" valign="middle">
+
+<h3>🔐 Authentication & CS Fundamentals</h3>
+
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bcrypt-3385FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DSA-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ADA-6A5ACD?style=for-the-badge"/>
+
+</td>
+<td width="50%" height="180" align="center" valign="middle">
+
+<h3>🔧 Tools & Platforms</h3>
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+
+</td>
+</tr>
+</table>
 
 
+### Up close
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<a href="https://github.com/ShivansGupta25/envsentinel"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=0&r=envsentinel&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=0&r=envsentinel&mode=dark&v=2026-11-11" width="49%" alt="envsentinel: Validate .env files, generate TypeScript types, and catch leaked secrets before they're committed. Zero dependencies. CLI + library. https://www.npmjs.com/package/@shivansgupta/envsentinel" /></picture></a> <a href="https://github.com/ShivansGupta25/Safe-Shield"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=1&r=Safe-Shield&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=1&r=Safe-Shield&mode=dark&v=2026-11-11" width="49%" alt="Safe-Shield: " /></picture></a>
+<a href="https://github.com/ShivansGupta25/StreamVerse"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=2&r=StreamVerse&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=2&r=StreamVerse&mode=dark&v=2026-11-11" width="49%" alt="StreamVerse: A modern movie discovery web app to explore trending and popular movies with search, filters, and a clean responsive UI." /></picture></a> <a href="https://github.com/ShivansGupta25/Love_Calculator"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=3&r=Love_Calculator&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=3&r=Love_Calculator&mode=dark&v=2026-11-11" width="49%" alt="Love_Calculator: A simple Love Calculator that generates a compatibility score between two names." /></picture></a>
 
----
-[![](https://visitcount.itsvg.in/api?id=Shivans-cyber&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=22&pause=1200&color=FFFFFF&center=true&vCenter=true&width=750&lines=Thank+you+for+visiting+my+profile+🙏;Would+love+your+feedback+and+thoughts+✨;Feel+free+to+reach+out+and+connect+🤝" />
-</p>
-
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=shivansgupta25&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=shivansgupta25&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
