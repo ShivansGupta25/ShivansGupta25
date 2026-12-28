@@ -16,7 +16,32 @@
 
 ---
 
+## `whoami` — About Me
 
+```js
+const shivans = {
+  name: "Shivans Gupta",
+  role: "Computer Science & AI Student",
+  education: "B.Tech — Computer Science & AI",
+  focus: [
+    "Backend Development",
+    "REST API Development",
+    "Authentication & Authorization",
+    "Database Management",
+    "Open Source Development"
+  ],
+  currentlyImproving: [
+    "System Design and Software Architecture",
+    "Artificial Intelligence and Machine Learning",
+    "Scalable Backend Systems",
+    "Open Source Contributions"
+  ],
+  mindset: "Learn. Build. Contribute. Repeat."
+};
+```
+> **My approach:** Learn continuously. Build consistently. Contribute meaningfully.
+
+---
 
 ## 💻 Tech Stack & Tools
 
@@ -73,8 +98,9 @@
 </tr>
 </table>
 
+---
 
-### Up close
+## Up close
 
 <a href="https://github.com/ShivansGupta25/envsentinel"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=0&r=envsentinel&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=0&r=envsentinel&mode=dark&v=2026-11-11" width="49%" alt="envsentinel: Validate .env files, generate TypeScript types, and catch leaked secrets before they're committed. Zero dependencies. CLI + library. https://www.npmjs.com/package/@shivansgupta/envsentinel" /></picture></a> <a href="https://github.com/ShivansGupta25/Safe-Shield"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=1&r=Safe-Shield&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=1&r=Safe-Shield&mode=dark&v=2026-11-11" width="49%" alt="Safe-Shield: " /></picture></a>
 <a href="https://github.com/ShivansGupta25/StreamVerse"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=2&r=StreamVerse&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=2&r=StreamVerse&mode=dark&v=2026-11-11" width="49%" alt="StreamVerse: A modern movie discovery web app to explore trending and popular movies with search, filters, and a clean responsive UI." /></picture></a> <a href="https://github.com/ShivansGupta25/Love_Calculator"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=3&r=Love_Calculator&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=shivansgupta25&i=3&r=Love_Calculator&mode=dark&v=2026-11-11" width="49%" alt="Love_Calculator: A simple Love Calculator that generates a compatibility score between two names." /></picture></a>
