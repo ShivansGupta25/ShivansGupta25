@@ -27,8 +27,9 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=shivansgupta25&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=shivansgupta25&mode=dark&v=2026-11-11" width="100%" alt="About Shivans Gupta: CS & AI student passionate about backend development, scalable systems, system design, AI/ML, and open-source contributions." />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=shivansgupta25&mode=dark&v=2026-11-11" width="100%" alt="About Shivans Gupta: CS &amp;amp; AI Student | Backend Developer | Building Scalable Systems | Exploring AI/ML &amp;amp; System Design | Open Source Contributor" />
 </picture>
+
 ---
 
 ## `whoami` — About Me
